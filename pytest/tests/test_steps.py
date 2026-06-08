@@ -78,6 +78,48 @@ def test_with_steps_with_all_annotations_failed():
     assert False
 
 
+
+@testit.displayName('Автотест с вложенными шагами')
+def test_nested_steps():
+    with testit.step('Шаг 1: Подготовка окружения'):
+        with testit.step('Подшаг 1.1: Запуск приложения'):
+            with testit.step('Действие 1.1.1: Открыть главную страницу'):
+                pass
+            with testit.step('Действие 1.1.2: Дождаться загрузки'):
+                pass
+
+        with testit.step('Подшаг 1.2: Авторизация'):
+            with testit.step('Действие 1.2.1: Ввести логин'):
+                pass
+            with testit.step('Действие 1.2.2: Ввести пароль'):
+                pass
+
+    with testit.step('Шаг 2: Выполнение сценария'):
+        with testit.step('Подшаг 2.1: Создание записи'):
+            with testit.step('Действие 2.1.1: Открыть форму'):
+                pass
+            with testit.step('Действие 2.1.2: Заполнить поля'):
+                pass
+
+        with testit.step('Подшаг 2.2: Сохранение'):
+            with testit.step('Действие 2.2.1: Нажать кнопку «Сохранить»'):
+                pass
+            with testit.step('Действие 2.2.2: Проверить уведомление'):
+                pass
+
+    with testit.step('Шаг 3: Проверка результата'):
+        with testit.step('Подшаг 3.1: Проверка данных'):
+            with testit.step('Действие 3.1.1: Найти запись в списке'):
+                pass
+            with testit.step('Действие 3.1.2: Сверить значения полей'):
+                pass
+
+    assert True
+
+
+
 def teardown_method():
     with testit.step('Close Chrome browser'):
         pass
+
+

@@ -65,6 +65,18 @@ def test_with_add_message_method_failed():
     assert False
 
 
+def test_with_add_work_item_ids_method_success():
+    testit.addWorkItemIds("554", 555)
+
+    assert True
+
+
+def test_with_add_work_item_ids_method_failed():
+    testit.addWorkItemIds("123", 321)
+
+    assert False
+
+
 def test_with_all_methods_success():
     testit.addLinks(
         url="https://test01.example",
@@ -85,6 +97,7 @@ def test_with_all_methods_success():
         testit.addAttachments(attachment_paths)
 
     testit.addMessage("Message")
+    testit.addWorkItemIds("554", 555)
 
     assert True
 
@@ -109,5 +122,6 @@ def test_with_all_methods_failed():
         testit.addAttachments(attachment_paths)
 
     testit.addMessage("Message")
+    testit.addWorkItemIds("123", 321)
 
     assert False

@@ -11,3 +11,5 @@ This repository contains samples for Python testing frameworks and Test IT adapt
 
 * [Appium](https://github.com/testit-tms/python-examples/tree/main/appium)
 
+* [Appium Nose](https://github.com/testit-tms/python-examples/tree/main/appium-nose)
+

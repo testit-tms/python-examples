@@ -1,6 +1,6 @@
-pytest>=5.0.0
+nose2
 Appium-Python-Client>=3.0.0
 # Install local adapters separately:
 #   pip install -e ../../adapters-python/testit-python-commons
-#   pip install -e ../../adapters-python/testit-adapter-pytest
+#   pip install -e ../../adapters-python/testit-adapter-nose
 #   pip install -e ../../adapters-python/testit-adapter-appium

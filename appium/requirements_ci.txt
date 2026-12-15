@@ -1,2 +1,2 @@
-pytest>=5.0.0
+nose2
 Appium-Python-Client>=3.0.0
